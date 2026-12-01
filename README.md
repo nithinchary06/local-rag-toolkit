@@ -1,6 +1,6 @@
 # LocalRAG
 
-[![Tests](https://github.com/Nithinchary06/local-rag-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/Nithinchary06/local-rag-toolkit/actions/workflows/tests.yml) [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Tests](https://github.com/nithinchary06/local-rag-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/nithinchary06/local-rag-toolkit/actions/workflows/tests.yml) [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **A small, local-first Python toolkit for searching your documents and building grounded RAG applications.**
 
@@ -166,7 +166,7 @@ ruff check .
 - [ ] Publish package releases to PyPI.
 - [ ] Add more examples and documentation.
 
-Feature requests and bug reports are welcome in [GitHub Issues](https://github.com/Nithinchary06/local-rag-toolkit/issues).
+Feature requests and bug reports are welcome in [GitHub Issues](https://github.com/nithinchary06/local-rag-toolkit/issues).
 
 ## Contributing
 

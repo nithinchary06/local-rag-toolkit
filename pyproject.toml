@@ -30,9 +30,9 @@ semantic = ["sentence-transformers>=3.0"]
 localrag = "localrag.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/Nithinchary06/local-rag-toolkit"
-Repository = "https://github.com/Nithinchary06/local-rag-toolkit"
-Issues = "https://github.com/Nithinchary06/local-rag-toolkit/issues"
+Homepage = "https://github.com/nithinchary06/local-rag-toolkit"
+Repository = "https://github.com/nithinchary06/local-rag-toolkit"
+Issues = "https://github.com/nithinchary06/local-rag-toolkit/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
